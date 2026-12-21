@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/adityasingh1550-png/Aditya-DSA/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/adityasingh1550-png/Aditya-DSA/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/adityasingh1550-png/Aditya-DSA/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
+| [1922-count-good-numbers](https://github.com/adityasingh1550-png/Aditya-DSA/tree/master/1922-count-good-numbers) |
 ## Simulation
 |  |
 | ------- |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/adityasingh1550-png/Aditya-DSA/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/adityasingh1550-png/Aditya-DSA/tree/master/0231-power-of-two) |
+| [1922-count-good-numbers](https://github.com/adityasingh1550-png/Aditya-DSA/tree/master/1922-count-good-numbers) |
 ## Union-Find
 |  |
 | ------- |
